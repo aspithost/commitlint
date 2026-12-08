@@ -55,13 +55,16 @@
     "typecheck": "tsc -p tsconfig.build.json --noEmit && tsc -p tsconfig.spec.json",
     "prepare": "husky || true"
   },
+  "overrides": {
+    "minimatch": "^11.0.8"
+  },
   "dependencies": {
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/format": "^21.3.0",
     "@commitlint/types": "^21.3.0"
   },
   "devDependencies": {
-    "@abelspithost/conventional-commits-changelog": "^0.1.1",
+    "@abelspithost/conventional-commits-changelog": "^0.1.2",
     "@abelspithost/eslint-config-ts": "^3.2.6",
     "@abelspithost/tsconfig-node": "^0.1.2",
     "@abelspithost/vitest-config": "^0.3.0",
