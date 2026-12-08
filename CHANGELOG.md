@@ -1,5 +1,16 @@
 I created this changelog with [@abelspithost/conventional-commits-changelog](https://github.com/aspithost/conventional-commits-changelog)
 
+## 0.3.2 (2026-12-08)
+
+### :bug: Bug Fixes
+
+* add security bump of minimatch, fixes security warning ([09f59e5](https://github.com/aspithost/commitlint/commit/09f59e56bb32d422a63431c61ee6c4bf98380f87))
+
+### :books: Documentation
+
+* add src folder to files, improves dx ([b8973b9](https://github.com/aspithost/commitlint/commit/b8973b94f57cbbdd84f7b93416787d753aec15cc))
+* update required node version ([c72410b](https://github.com/aspithost/commitlint/commit/c72410bcc0ce55877e4cd0aca18bf536bc7cab67))
+
 ## 0.3.1 (2026-11-22)
 
 ### :books: Documentation
