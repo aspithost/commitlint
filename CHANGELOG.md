@@ -1,5 +1,15 @@
 I created this changelog with [@abelspithost/conventional-commits-changelog](https://github.com/aspithost/conventional-commits-changelog)
 
+## 0.3.3 (2026-12-14)
+
+### :recycle: Code Refactoring
+
+* remove unnecessary override ([3ea8800](https://github.com/aspithost/commitlint/commit/3ea8800febb76661a6c6853d1981bf7ab129bc4f))
+
+### :construction_worker: Continuous Integration
+
+* target new version of ci and cicd flows ([9dd2458](https://github.com/aspithost/commitlint/commit/9dd24585bccfea1d081832be2c522364d6d30de1))
+
 ## 0.3.2 (2026-12-08)
 
 ### :bug: Bug Fixes
