@@ -55,9 +55,6 @@
     "typecheck": "tsc -p tsconfig.build.json --noEmit && tsc -p tsconfig.spec.json",
     "prepare": "husky || true"
   },
-  "overrides": {
-    "minimatch": "^11.0.8"
-  },
   "dependencies": {
     "@commitlint/config-conventional": "^21.3.0",
     "@commitlint/format": "^21.3.0",
